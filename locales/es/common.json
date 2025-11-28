@@ -1,0 +1,38 @@
+{
+    "slogan": "Espacios personalizados, armonía duradera.",
+    "test_title": "Título para pruebas",
+    "test_description": "Descripción para pruebas",
+    "extraText": "EXPLORA LA COLECCIÓN",
+    "kitchenHome": {
+        "extraText": "",
+        "title": "ELARA",
+        "description": "CADA LÍNEA, CADA MATERIAL, DISEÑADO PARA AQUELLOS QUE VIVEN CON PROPÓSITO." 
+    },
+    "dressingHome": {
+        "extraText": "",
+        "title": "ESSENCE",
+        "description": "EL DISEÑO SE FUSIONA CON EL ESTILO DE VIDA EN TU VESTIDOR." 
+    },
+    "loungresHome": {
+        "extraText": "",
+        "title": "AURA",
+        "description": "DONDE LA ARMONÍA SE ENCUENTRA CON EL DISEÑO." 
+    },
+    "zenithHome": {
+        "extraText": "",
+        "title": "ZENITH",
+        "description": "CREADO PARA EL EQUILIBRIO. DISEÑADO PARA LA VIDA" 
+    },
+    "outdoorHome": {
+        "extraText": "",
+        "title": "AUTODDOR",
+        "description": "NATURALEZA EN FLUJO CON EL DISEÑO." 
+    },
+    
+    "footer": {
+        "text": "Mantente conectado con todo",
+        "name": "HARMONI BUILDERS",
+        "description": "Recibe las últimas noticias, ofertas especiales y contenido exclusivo.",
+        "email": "Correo Electrónico"
+    }
+}

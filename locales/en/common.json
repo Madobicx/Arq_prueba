@@ -1,0 +1,39 @@
+{
+    "slogan": "Customized spaces, lasting harmony.",
+    "test_title": "Test Title",
+    "test_description": "Test Description",
+    "extraText": "EXPLORE THE COLLECTION",
+    "kitchenHome": {
+        "extraText": "",
+        "title": "ELARA",
+        "description": "EVERY LINE, EVERY MATERIAL, DESIGNED FOR THOSE WHO LIVE WITH PURPOSE."
+    },
+    "dressingHome": {
+        "extraText": "",
+        "title": "ESSENCE",
+        "description": "DESIGN MEETS LIFESTYLE IN YOUR DRESSING ROOM."
+    },
+    "loungresHome": {
+        "extraText": "",
+        "title": "AURA",
+        "description": "WHERE HARMONY MEETS DESIGN."
+    },
+    "zenithHome": {
+        "extraText": "",
+        "title": "ZENITH",
+        "description": "BUILD FOR BALANCE. DESIGNED FOR LIFE."
+    },
+    "outdoorHome": {
+        "extraText": "",
+        "title": "OUTDOOR",
+        "description": "NATURE IN FLOW WITH DESIGN."
+    },
+
+
+    "footer": {
+        "text": "Stay connected to all things ",
+        "name": "HARMONI Lifestyle",
+        "description": "Receive the lastest news,special offers and exclusives.",
+        "email": "Email Address"
+    }
+}
